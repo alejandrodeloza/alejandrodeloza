@@ -10,9 +10,8 @@
 * Aprender a desarrollar software como un profesional.
 
 # Contactos
-## Linkedln
-(www.linkedin.com/in/
-alejandro-de-loza-e-4b5092388)
+## LinkedIn
+(www.linkedin.com/in/alejandro-de-loza-e-4b5092388)
 
 
 <!--
