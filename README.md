@@ -1,16 +1,18 @@
-## Hola soy Alejandro!!
-# Intereses personales
+# Hola soy Alejandro!!
+## Intereses personales
 * Desarrrollo de software.
 * Desarrollo de software en microcontroladores.
 * Desarrollo de inteligencia artificial.
-# Lenguajes:
+## Lenguajes:
 * C
 * Phyton
-# Metas
+## Metas
 * Aprender a desarrollar software como un profesional.
 
-## Contactos
-# Linkedln
+# Contactos
+## Linkedln
+(www.linkedin.com/in/
+alejandro-de-loza-e-4b5092388)
 
 
 <!--
